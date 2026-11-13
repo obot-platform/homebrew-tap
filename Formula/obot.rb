@@ -5,20 +5,20 @@
 class Obot < Formula
   desc "Obot CLI"
   homepage "https://github.com/obot-platform/obot"
-  version "0.28.0"
+  version "0.28.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/obot-platform/obot/releases/download/v0.28.0/obot_v0.28.0_darwin_amd64.tar.gz"
-      sha256 "8f58484981463058370c65ce03eaf9a65a36620251fda58eea7868edea960710"
+      url "https://github.com/obot-platform/obot/releases/download/v0.28.1/obot_v0.28.1_darwin_amd64.tar.gz"
+      sha256 "10b44bddd55185d3ac5febe2d55ba95b424d047168766da627ba4ff97878ecdb"
 
       define_method(:install) do
         bin.install "obot"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/obot-platform/obot/releases/download/v0.28.0/obot_v0.28.0_darwin_arm64.tar.gz"
-      sha256 "cc7b433f69cb555dc02a3a026f764abc2108dbbe9b31e3d9109a97f3509817e1"
+      url "https://github.com/obot-platform/obot/releases/download/v0.28.1/obot_v0.28.1_darwin_arm64.tar.gz"
+      sha256 "2f63133aeb0c23fd2e5e4e50cada4f7f856ad6a916ced03206df1da58fa390dd"
 
       define_method(:install) do
         bin.install "obot"
@@ -28,15 +28,15 @@ class Obot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/obot-platform/obot/releases/download/v0.28.0/obot_v0.28.0_linux_amd64.tar.gz"
-      sha256 "9b25f6629557833e9eb13da3b5bb865dcd56f8f92dfd9a817ac019b3fbc02a06"
+      url "https://github.com/obot-platform/obot/releases/download/v0.28.1/obot_v0.28.1_linux_amd64.tar.gz"
+      sha256 "ef3fb2bbd37a42e047a3114cf5f34ca94dcffb26bb63f9605e13846831f7c08b"
       define_method(:install) do
         bin.install "obot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/obot-platform/obot/releases/download/v0.28.0/obot_v0.28.0_linux_arm64.tar.gz"
-      sha256 "f495d31f7e0b7200f34171357e7035b2cddb9ff016b10d92d513809c9aa20665"
+      url "https://github.com/obot-platform/obot/releases/download/v0.28.1/obot_v0.28.1_linux_arm64.tar.gz"
+      sha256 "be75d09e97f829da0b933dec36f6a38833ac12ddc84110cfa4683a1dc8359402"
       define_method(:install) do
         bin.install "obot"
       end
